@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "kandle",
+    "tag": "v0.18.0",
+    "name": "v0.18.0",
+    "published_at": "2026-12-14T17:02:50Z",
+    "url": "https://github.com/Kernel-Hunter/kandle/releases/tag/v0.18.0",
+    "stars": 76
+  },
+  {
+    "repo": "boost",
+    "tag": "v1.5.6",
+    "name": "Boost v1.5.6",
+    "published_at": "2026-12-10T15:15:08Z",
+    "url": "https://github.com/Kernel-Hunter/boost/releases/tag/v1.5.6",
+    "stars": 32
+  },
+  {
+    "repo": "vesper",
+    "tag": "v0.48.1",
+    "name": "Vesper v0.48.1",
+    "published_at": "2026-12-10T02:58:29Z",
+    "url": "https://github.com/Kernel-Hunter/vesper/releases/tag/v0.48.1",
+    "stars": 6
+  },
+  {
+    "repo": "mudroom",
+    "tag": "v0.7.2",
+    "name": "Mudroom 0.7.2",
+    "published_at": "2026-12-10T02:26:29Z",
+    "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.2",
+    "stars": 24
+  },
+  {
+    "repo": "narrata",
+    "tag": "v0.2.1",
+    "name": "v0.2.1",
+    "published_at": "2026-12-09T23:56:53Z",
+    "url": "https://github.com/Kernel-Hunter/narrata/releases/tag/v0.2.1",
+    "stars": 1
+  }
+]

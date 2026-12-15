@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-labelledby="t d">
+<title id="t">narrata v0.2.1</title>
+<desc id="d">narrata v0.2.1, released 2026-12-09.</desc>
+<style>
+@font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
+text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ln{animation:fadein .35s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+<path d="M16 -40V80M864 -40V80" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="40" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="40" fill="url(#grid)"/>
+<g class="ln" style="animation-delay:0.52s">
+<rect x="42" y="4" width="796" height="32" fill="#00d9ff" fill-opacity=".04"/>
+<text x="52" y="25" class="dim" style="font-size:13px">2026-12-09</text>
+<text x="146" y="25" class="cy" style="font-size:13px">›</text>
+<text x="164" y="25" style="font-size:14px" xml:space="preserve"><tspan class="fg">narrata</tspan> <tspan class="gr">v0.2.1</tspan></text>
+<path transform="translate(774.2 14) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/>
+<text x="800.0" y="25" text-anchor="end" class="dim" style="font-size:13px">1</text>
+<path d="M812 25l8-8M814 17h6v6" fill="none" stroke="#00d9ff" stroke-width="1.5"/>
+</g>
+<path d="M16 0V40M864 0V40" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>

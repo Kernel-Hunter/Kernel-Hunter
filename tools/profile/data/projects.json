@@ -1,0 +1,87 @@
+[
+  {
+    "name": "boost",
+    "url": "https://github.com/Kernel-Hunter/boost",
+    "description": "Free, open source Mac menu bar app for memory and disk. See what uses your RAM, keep a week of history, pause idle apps, find large files, and uninstall cleanly. No network access.",
+    "owner": "Kernel-Hunter",
+    "stars": 32,
+    "language": "Swift",
+    "release": "v1.5.6",
+    "topics": [
+      "disk-cleaner",
+      "macos",
+      "memory-management",
+      "menu-bar-app"
+    ]
+  },
+  {
+    "name": "mudroom",
+    "url": "https://github.com/Kernel-Hunter/mudroom",
+    "description": "Run Claude Code, Codex and other coding agents in a local VM on a clone of your project, then review their changes like a pull request. Mac app, CLI for Linux and Windows.",
+    "owner": "Kernel-Hunter",
+    "stars": 24,
+    "language": "Swift",
+    "release": "v0.7.2",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "macos",
+      "sandbox"
+    ]
+  },
+  {
+    "name": "kandle",
+    "url": "https://github.com/Kernel-Hunter/kandle",
+    "description": "Free, open-source charts for crypto, stocks and forex that your AI agent can drive. Indicators, drawing tools, scripts with strategy backtests, alerts, bar replay and multi-chart layouts, with an MCP server for Claude Code, Codex, Cursor and Gemini CLI.",
+    "owner": "Kernel-Hunter",
+    "stars": 76,
+    "language": "TypeScript",
+    "release": "v0.18.0",
+    "topics": [
+      "ai-agents",
+      "candlestick-chart",
+      "charting",
+      "claude-code"
+    ]
+  },
+  {
+    "name": "vesper",
+    "url": "https://github.com/Kernel-Hunter/vesper",
+    "description": "All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama.",
+    "owner": "Kernel-Hunter",
+    "stars": 6,
+    "language": "Python",
+    "release": "v0.48.1",
+    "topics": [
+      "ai-agent",
+      "cli",
+      "coding-agent",
+      "desktop-app"
+    ]
+  },
+  {
+    "name": "narrata",
+    "url": "https://github.com/Kernel-Hunter/narrata",
+    "description": "Free, open-source alternative to Speechify. Reads PDFs, EPUBs and web pages aloud with word highlighting; the voice runs in your browser. Web app and Chrome extension.",
+    "owner": "Kernel-Hunter",
+    "stars": 1,
+    "language": "TypeScript",
+    "release": "v0.2.1",
+    "topics": [
+      "accessibility",
+      "chrome-extension",
+      "dyslexia",
+      "kokoro"
+    ]
+  },
+  {
+    "name": "icloud_photos_downloader",
+    "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
+    "description": "A command-line tool to download photos from iCloud",
+    "owner": "icloud-photos-downloader",
+    "stars": 12608,
+    "language": "Python",
+    "release": "v1.36.2",
+    "topics": []
+  }
+]
