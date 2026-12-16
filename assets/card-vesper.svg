@@ -21,7 +21,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <path d="M424 -40V240" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <rect x="0" y="0" width="424" height="200" fill="#03040a"/>
 <rect x="0" y="0" width="424" height="200" fill="url(#grid)"/>
-<g class="ln" style="animation-delay:0.66s">
+<g class="ln" style="animation-delay:0.42s">
 <path d="M10 12H372L388 28V188H26L10 172Z" fill="#00d9ff" fill-opacity=".035"/>
 <path d="M10 12H372L388 28V188H26L10 172Z" fill="none" stroke="#00d9ff" stroke-opacity=".4"/>
 <path d="M372 12L388 28" stroke="#00d9ff" stroke-width="2"/>
