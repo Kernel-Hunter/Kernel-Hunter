@@ -4,7 +4,7 @@
     "url": "https://github.com/Kernel-Hunter/kandle",
     "description": "Free, open-source charts for crypto, stocks and forex that your AI agent can drive. Indicators, drawing tools, scripts with strategy backtests, alerts, bar replay and multi-chart layouts, with an MCP server for Claude Code, Codex, Cursor and Gemini CLI.",
     "owner": "Kernel-Hunter",
-    "stars": 79,
+    "stars": 80,
     "language": "TypeScript",
     "release": "v0.19.0",
     "topics": [
@@ -79,7 +79,7 @@
     "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
     "description": "A command-line tool to download photos from iCloud",
     "owner": "icloud-photos-downloader",
-    "stars": 12619,
+    "stars": 12624,
     "language": "Python",
     "release": "v1.36.2",
     "topics": []
