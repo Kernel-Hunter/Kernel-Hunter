@@ -6,7 +6,7 @@
     "owner": "Kernel-Hunter",
     "stars": 80,
     "language": "TypeScript",
-    "release": "v0.19.0",
+    "release": "v0.20.0",
     "topics": [
       "ai-agents",
       "candlestick-chart",
@@ -79,7 +79,7 @@
     "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
     "description": "A command-line tool to download photos from iCloud",
     "owner": "icloud-photos-downloader",
-    "stars": 12624,
+    "stars": 12627,
     "language": "Python",
     "release": "v1.36.2",
     "topics": []

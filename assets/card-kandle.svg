@@ -29,7 +29,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="70" y="46" font-weight="700" class="cy" style="font-size:17px">kandle</text>
 <path d="M142.2 43l8-8M144.2 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
 <rect x="70" y="58" width="130.0" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8"/>
-<text x="78" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.19.0</text>
+<text x="78" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.20.0</text>
 <text x="70" y="100" class="fg" style="font-size:13px">Free, open-source charts for crypto, stocks</text>
 <text x="70" y="120" class="fg" style="font-size:13px">and forex that your AI agent can drive.</text>
 <text x="70" y="140" class="fg" style="font-size:13px">Indicators, drawing tools, scripts with…</text>
