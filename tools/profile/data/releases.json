@@ -1,10 +1,10 @@
 [
   {
     "repo": "kandle",
-    "tag": "v0.20.0",
-    "name": "v0.20.0",
-    "published_at": "2026-12-18T19:05:32Z",
-    "url": "https://github.com/Kernel-Hunter/kandle/releases/tag/v0.20.0",
+    "tag": "v0.21.0",
+    "name": "v0.21.0",
+    "published_at": "2026-12-22T00:25:12Z",
+    "url": "https://github.com/Kernel-Hunter/kandle/releases/tag/v0.21.0",
     "stars": 82
   },
   {
@@ -29,7 +29,7 @@
     "name": "Mudroom 0.7.2",
     "published_at": "2026-12-10T02:26:29Z",
     "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.2",
-    "stars": 24
+    "stars": 25
   },
   {
     "repo": "narrata",
