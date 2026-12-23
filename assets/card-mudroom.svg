@@ -29,7 +29,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="28" y="46" font-weight="700" class="cy" style="font-size:17px">mudroom</text>
 <path d="M110.39999999999999 43l8-8M112.39999999999999 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
 <rect x="28" y="58" width="122.39999999999999" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8"/>
-<text x="36" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.7.2</text>
+<text x="36" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.7.3</text>
 <text x="28" y="100" class="fg" style="font-size:13px">Run Claude Code, Codex and other coding</text>
 <text x="28" y="120" class="fg" style="font-size:13px">agents in a local VM on a clone of your</text>
 <text x="28" y="140" class="fg" style="font-size:13px">project, then review their changes like a…</text>

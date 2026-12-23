@@ -1,11 +1,27 @@
 [
   {
+    "repo": "vesper",
+    "tag": "v0.49.0",
+    "name": "Vesper v0.49.0",
+    "published_at": "2026-12-22T22:30:34Z",
+    "url": "https://github.com/Kernel-Hunter/vesper/releases/tag/v0.49.0",
+    "stars": 6
+  },
+  {
+    "repo": "mudroom",
+    "tag": "v0.7.3",
+    "name": "Mudroom 0.7.3",
+    "published_at": "2026-12-22T17:03:12Z",
+    "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.3",
+    "stars": 25
+  },
+  {
     "repo": "kandle",
     "tag": "v0.21.0",
     "name": "v0.21.0",
     "published_at": "2026-12-22T00:25:12Z",
     "url": "https://github.com/Kernel-Hunter/kandle/releases/tag/v0.21.0",
-    "stars": 82
+    "stars": 83
   },
   {
     "repo": "boost",
@@ -13,23 +29,7 @@
     "name": "Boost v1.5.6",
     "published_at": "2026-12-10T15:15:08Z",
     "url": "https://github.com/Kernel-Hunter/boost/releases/tag/v1.5.6",
-    "stars": 34
-  },
-  {
-    "repo": "vesper",
-    "tag": "v0.48.1",
-    "name": "Vesper v0.48.1",
-    "published_at": "2026-12-10T02:58:29Z",
-    "url": "https://github.com/Kernel-Hunter/vesper/releases/tag/v0.48.1",
-    "stars": 6
-  },
-  {
-    "repo": "mudroom",
-    "tag": "v0.7.2",
-    "name": "Mudroom 0.7.2",
-    "published_at": "2026-12-10T02:26:29Z",
-    "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.2",
-    "stars": 25
+    "stars": 35
   },
   {
     "repo": "narrata",
