@@ -49,7 +49,7 @@
     "url": "https://github.com/Kernel-Hunter/mudroom",
     "description": "Run Claude Code, Codex and other coding agents on a clone of your project, then review their changes like a pull request. The Mac app uses a Linux micro-VM; the Linux and Windows CLI uses Docker or Podman.",
     "owner": "Kernel-Hunter",
-    "stars": 25,
+    "stars": 26,
     "language": "Swift",
     "release": "v0.7.3",
     "topics": [
@@ -79,7 +79,7 @@
     "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
     "description": "A command-line tool to download photos from iCloud",
     "owner": "icloud-photos-downloader",
-    "stars": 12651,
+    "stars": 12652,
     "language": "Python",
     "release": "v1.36.2",
     "topics": []

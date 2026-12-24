@@ -29,7 +29,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="146" y="25" class="cy" style="font-size:13px">›</text>
 <text x="164" y="25" style="font-size:14px" xml:space="preserve"><tspan class="fg">mudroom</tspan> <tspan class="gr">v0.7.3</tspan></text>
 <path transform="translate(766.4 14) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/>
-<text x="800.0" y="25" text-anchor="end" class="dim" style="font-size:13px">25</text>
+<text x="800.0" y="25" text-anchor="end" class="dim" style="font-size:13px">26</text>
 <path d="M812 25l8-8M814 17h6v6" fill="none" stroke="#00d9ff" stroke-width="1.5"/>
 </g>
 <path d="M16 0V40M864 0V40" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
