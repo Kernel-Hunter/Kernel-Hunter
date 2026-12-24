@@ -476,7 +476,7 @@ def build_releases_more():
 
 # ──────────────────────────────── links ───────────────────────────────
 LINKS = [
-    ("portfolio", "Portfolio", "karimmasmoudi", "https://karimmasmoudi.vercel.app"),
+    ("portfolio", "Portfolio", "karimmasmoudi", "https://karimmasmoudi.com"),
     ("linkedin", "LinkedIn", "in/karim-masmoudi", "https://www.linkedin.com/in/karim-masmoudi-224816291/"),
     ("x", "X", "@Karim__Masmoudi", "https://x.com/Karim__Masmoudi"),
     ("bluesky", "Bluesky", "@kernel-hunter", "https://bsky.app/profile/kernel-hunter.bsky.social"),
