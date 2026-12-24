@@ -4,9 +4,9 @@
     "url": "https://github.com/Kernel-Hunter/kandle",
     "description": "Free, open-source charts for crypto, stocks and forex that your AI agent can drive. Indicators, drawing tools, scripts with strategy backtests, alerts, bar replay and multi-chart layouts, with an MCP server for Claude Code, Codex, Cursor and Gemini CLI.",
     "owner": "Kernel-Hunter",
-    "stars": 83,
+    "stars": 84,
     "language": "TypeScript",
-    "release": "v0.21.0",
+    "release": "v0.22.0",
     "topics": [
       "ai-agents",
       "candlestick-chart",
@@ -21,7 +21,7 @@
     "owner": "Kernel-Hunter",
     "stars": 6,
     "language": "Python",
-    "release": "v0.49.0",
+    "release": "v0.58.1",
     "topics": [
       "ai-agent",
       "cli",
@@ -47,7 +47,7 @@
   {
     "name": "mudroom",
     "url": "https://github.com/Kernel-Hunter/mudroom",
-    "description": "Run Claude Code, Codex and other coding agents in a local VM on a clone of your project, then review their changes like a pull request. Mac app, CLI for Linux and Windows.",
+    "description": "Run Claude Code, Codex and other coding agents on a clone of your project, then review their changes like a pull request. The Mac app uses a Linux micro-VM; the Linux and Windows CLI uses Docker or Podman.",
     "owner": "Kernel-Hunter",
     "stars": 25,
     "language": "Swift",
@@ -79,7 +79,7 @@
     "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
     "description": "A command-line tool to download photos from iCloud",
     "owner": "icloud-photos-downloader",
-    "stars": 12648,
+    "stars": 12651,
     "language": "Python",
     "release": "v1.36.2",
     "topics": []
