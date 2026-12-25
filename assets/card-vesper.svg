@@ -29,7 +29,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="28" y="46" font-weight="700" class="cy" style="font-size:17px">vesper</text>
 <path d="M100.19999999999999 43l8-8M102.19999999999999 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
 <rect x="28" y="58" width="130.0" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8"/>
-<text x="36" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.58.1</text>
+<text x="36" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v0.63.0</text>
 <text x="28" y="100" class="fg" style="font-size:13px">All-in-one AI coding agent for your</text>
 <text x="28" y="120" class="fg" style="font-size:13px">terminal and desktop. Plans, edits, checks</text>
 <text x="28" y="140" class="fg" style="font-size:13px">its work, undoes, reviews diffs. MCP,…</text>

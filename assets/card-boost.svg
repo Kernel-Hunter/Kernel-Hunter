@@ -29,7 +29,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="70" y="46" font-weight="700" class="cy" style="font-size:17px">boost</text>
 <path d="M132.0 43l8-8M134.0 35h6v6" fill="none" stroke="#00d9ff" stroke-width="1.6"/>
 <rect x="70" y="58" width="122.39999999999999" height="18" fill="none" stroke="#3fb950" stroke-opacity=".8"/>
-<text x="78" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v1.5.6</text>
+<text x="78" y="71" letter-spacing="1" fill="#3fb950" style="font-size:11px">RELEASE v1.6.0</text>
 <text x="70" y="100" class="fg" style="font-size:13px">Free, open source Mac menu bar app for</text>
 <text x="70" y="120" class="fg" style="font-size:13px">memory and disk. See what uses your RAM,</text>
 <text x="70" y="140" class="fg" style="font-size:13px">keep a week of history, pause idle apps,…</text>
